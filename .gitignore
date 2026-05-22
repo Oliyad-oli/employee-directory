@@ -36,6 +36,3 @@ target/
 .vscode/
 *.iml
 .DS_Store
-
-*.deb
-*.zip
